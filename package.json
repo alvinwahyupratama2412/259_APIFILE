@@ -1,10 +1,11 @@
 {
   "name": "pertemuan-12",
   "version": "1.0.0",
-  "description": "",
+  "description": "REST API Perpustakaan dengan Express, Sequelize, dan PostgreSQL",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node index.js",
+    "dev": "nodemon index.js"
   },
   "keywords": [],
   "author": "",
